@@ -14,7 +14,7 @@
 | **Dil**          | Python 3                                           |
 | **Çatı**         | PyQt5 (masaüstü GUI)                               |
 | **Veritabanı**   | SQLite3                                            |
-| **Dosya Sayısı** | 4 (`models.py`, `app.py`, `test.py`, `README.md`)  |
+| **Dosya Sayısı** | 5 (`models.py`, `app.py`, `test.py`, `app.spec`, `README.md`) |
 | **Test Sayısı**  | 62 (tümü başarılı)                                 |
 | **Roller**       | `uye` (varsayılan) · `admin` (tam yetki)           |
 
@@ -105,7 +105,8 @@ Uygulama ilk açıldığında otomatik olarak aşağıdaki demo hesaplar oluştu
 proje6/
 ├── models.py          # Veritabanı + 3 ana sınıf + rol + admin metodları
 ├── app.py             # PyQt5 arayüz + Üye/Admin giriş + silme panelleri
-├── test.py            # 57 test senaryosu
+├── test.py            # 62 test senaryosu
+├── app.spec           # PyInstaller ile exe üretme ayarı
 ├── README.md          # Bu dosya
 └── tarif_platformu.db # (çalıştırınca otomatik oluşur, admin hesabı seed edilir)
 ```

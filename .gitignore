@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.log
+logs/
+
+# Local databases (the app creates them with demo data on first run)
+*.db
+*.sqlite3
+
+# PyInstaller
+build/
+dist/
+*.exe
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
