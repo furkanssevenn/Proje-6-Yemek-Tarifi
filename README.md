@@ -179,7 +179,7 @@ proje6/
 
 ### Kurulum
 ```bash
-pip install PyQt5
+pip install -r requirements.txt
 ```
 
 ### Çalıştırma
